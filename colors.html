@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part 2: Colors and text you can read · Accessible Design Systems for Public Sites</title>
+<meta name="author" content="Christine Eum">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0B5563}a:hover{color:#063A43}
+a:focus-visible{outline:3px solid #0B5563;outline-offset:3px}
+.skip-link{position:absolute;left:-9999px;top:8px;background:#0B5563;color:#FFFFFF;padding:12px 16px;border-radius:8px;font-weight:700;z-index:10}
+.skip-link:focus{left:16px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div style="font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1B1B1B; background: #FFFFFF; font-size: 18px; line-height: 1.6">
+<div style="border-bottom: 1px solid #D6DBD9; background: #F4F6F5">
+<div style="max-width: 960px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; font-size: 15px">
+<a href="index.html" style="font-weight: 700; color: #1B1B1B; text-decoration: none">Accessible Design Systems for Public Sites</a>
+<span style="color: #4A4F4C">Part 2 of 6 · Colors and text</span>
+</div>
+</div>
+
+<main id="main" style="max-width: 960px; margin: 0 auto; padding: clamp(32px, 6vw, 56px) 20px 72px; display: flex; flex-direction: column; gap: clamp(40px, 6vw, 56px)">
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #0B5563">Part 2</p>
+<h1 style="margin: 0; font-size: clamp(32px, 6.5vw, 48px); line-height: 1.15">Colors and text you can read</h1>
+<p style="margin: 0; font-size: clamp(19px, 3vw, 22px); line-height: 1.5; color: #333836">If people can't read it, your design doesn't work. Pick colors and fonts once, check them once, and reuse them everywhere.</p>
+</section>
+
+<section style="background: #0B5563; color: #FFFFFF; border-radius: 16px; padding: clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">The rule</p>
+<p style="margin: 0; font-size: clamp(21px, 3.5vw, 26px); line-height: 1.4; font-weight: 700">Text needs a contrast of at least 4.5 to 1 against its background.</p>
+<p style="margin: 0; font-size: 18px">Large text (24 px and up, or 18.66 px bold) and things like icons, input borders, and focus rings need at least 3 to 1. This is WCAG 2.2 Level AA.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Example: a color system built for contrast</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<figure style="margin: 0; flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="images/uswds-color-system.webp" alt="The U.S. Web Design System color palette: families such as red, gold, green, blue, and gray, each shown as a row of swatches from light to dark." style="width: 100%; height: auto; border: 1px solid #D6DBD9; border-radius: 8px">
+<figcaption style="font-size: 15px; color: #4A4F4C">U.S. Web Design System color families. Each family runs from light to dark in numbered steps.</figcaption>
+</figure>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0">Look at how this palette is organized. Every color has a <b>family</b> (like "blue") and a <b>grade</b> from 0 (white) to 100 (black).</p>
+<p style="margin: 0">The trick: if two colors are <b>50 grades apart</b> or more, they pass the 4.5 to 1 text rule. 40 apart passes the 3 to 1 rule. Designers don't need to test every pair.</p>
+<p style="margin: 0">You can do the same in Figma. Name your raw colors with a family and a number, like <b>blue 70</b> or <b>gray 10</b>.</p>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Grades make contrast easy to check</h2>
+<p style="margin: 0">This chart shows the same idea in gray. The lines on the right connect pairs of grades that are far enough apart to pass.</p>
+<p style="margin: 0">Blue lines pass for large text. Green lines pass for all text.</p>
+</div>
+<figure style="margin: 0; flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="images/uswds-color-grades.webp" alt="Chart of gray swatches from grade 0 to 100, with lines connecting pairs of grades that meet WCAG AA Large and WCAG AA contrast." style="width: 100%; height: auto; border-radius: 8px">
+<figcaption style="font-size: 15px; color: #4A4F4C">U.S. Web Design System: color grades and the contrast they reach.</figcaption>
+</figure>
+</div>
+</section>
+
+<section style="background: #F4F6F5; border-radius: 16px; padding: clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #0B5563">Try this in Figma</p>
+<h3 style="margin: 0; font-size: clamp(21px, 3.5vw, 26px); line-height: 1.3">Check contrast as you pick a color</h3>
+<p style="margin: 0">Select a layer and click the color swatch under <b>Fill</b>. At the top of the color picker, Figma shows the contrast ratio against what's behind the layer, and a check mark if it passes AA.</p>
+<p style="margin: 0">The curved line on the color area shows where colors stop passing. Drag the dot across it to find a shade that works.</p>
+<p style="margin: 0">Read the number, not just the check. Here, 3.89 to 1 passes only for large text and icons. Body text needs 4.5 to 1.</p>
+</div>
+<figure style="margin: 0; flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="images/figma-fill-contrast-checker.webp" alt="Figma's Fill color picker for a fill named Brand 400, hex DE07C5. At the top it shows a contrast ratio of 3.89 to 1 with a check mark and AA. A curved line runs across the color area." style="width: 100%; height: auto; border: 1px solid #D6DBD9; border-radius: 8px; background: #FFFFFF">
+<figcaption style="font-size: 15px; color: #4A4F4C">Figma's color picker: the contrast ratio and AA check sit at the top, under Fill.</figcaption>
+</figure>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Name colors by their job</h2>
+<p style="margin: 0">Make two layers of color variables in Figma. Raw colors stay hidden. Your screens only use the "job" names. If the brand color changes, you change one value.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; font-size: 17px; overflow-wrap: anywhere">
+<div style="font-weight: 700; padding: 8px 0; border-bottom: 2px solid #1B1B1B">Job name (use this)</div>
+<div style="font-weight: 700; padding: 8px 0; border-bottom: 2px solid #1B1B1B">Points to</div>
+<div style="font-weight: 700; padding: 8px 0; border-bottom: 2px solid #1B1B1B">Looks like</div>
+<div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9">color/text/default</div><div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9">gray-90</div><div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9"><span style="display: inline-block; width: 64px; height: 24px; border-radius: 4px; background: #1B1B1B; vertical-align: middle"></span></div>
+<div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9">color/action/primary</div><div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9">teal-70</div><div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9"><span style="display: inline-block; width: 64px; height: 24px; border-radius: 4px; background: #0B5563; vertical-align: middle"></span></div>
+<div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9">color/feedback/error</div><div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9">red-60</div><div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9"><span style="display: inline-block; width: 64px; height: 24px; border-radius: 4px; background: #B42318; vertical-align: middle"></span></div>
+<div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9">color/surface/default</div><div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9">white</div><div style="padding: 8px 0; border-bottom: 1px solid #D6DBD9"><span style="display: inline-block; width: 64px; height: 24px; border-radius: 4px; background: #FFFFFF; border: 1px solid #8A918E; vertical-align: middle"></span></div>
+</div>
+<p style="margin: 0; font-size: 17px; color: #333836">Add a <b>High contrast</b> mode to the job-name collection, so you can switch a whole screen to stronger colors with one click.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #0B5563">Before the tokens</p>
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Prepare your colors: a 10-step scale</h2>
+<p style="margin: 0">Before you make tokens, build a full scale for each color you plan to use. Every scale has the same 10 steps, from <b>5</b> (lightest) to <b>90</b> (darkest). The numbers work like the grades above: aim for text and background colors 50 steps apart, then confirm with Figma's contrast checker.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+<div style="flex: 1 1 300px; min-width: 0; border: 1px solid #D6DBD9; border-radius: 12px; overflow: hidden">
+<div style="background: #F4F6F5; padding: 10px 16px; font-size: 15px; font-weight: 700; border-bottom: 1px solid #D6DBD9">Primary: <span style="font-weight: 400; color: #4A4F4C">Teal 5 to 90</span></div>
+<div style="display: flex; flex-direction: column; font-size: 16px; padding: 4px 0">
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #EEF7F8; border: 1px solid #C9CFCC; box-sizing: border-box"></span><span>Teal 5</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">EEF7F8</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #DCEFF2; border: 1px solid #C9CFCC; box-sizing: border-box"></span><span>Teal 10</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">DCEFF2</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #B5DEE4"></span><span>Teal 20</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">B5DEE4</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #86C7D1"></span><span>Teal 30</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">86C7D1</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #57ABB9"></span><span>Teal 40</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">57ABB9</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #2F8C9C"></span><span>Teal 50</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">2F8C9C</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #1A6F7E"></span><span>Teal 60</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">1A6F7E</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #0B5563"></span><span>Teal 70</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">0B5563</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #083F4A"></span><span>Teal 80</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">083F4A</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #052A31"></span><span>Teal 90</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">052A31</span></div>
+</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border: 1px solid #D6DBD9; border-radius: 12px; overflow: hidden">
+<div style="background: #F4F6F5; padding: 10px 16px; font-size: 15px; font-weight: 700; border-bottom: 1px solid #D6DBD9">Secondary: <span style="font-weight: 400; color: #4A4F4C">Amber 5 to 90</span></div>
+<div style="display: flex; flex-direction: column; font-size: 16px; padding: 4px 0">
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #FFF8EB; border: 1px solid #C9CFCC; box-sizing: border-box"></span><span>Amber 5</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">FFF8EB</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #FEF0D3; border: 1px solid #C9CFCC; box-sizing: border-box"></span><span>Amber 10</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">FEF0D3</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #FCDDA2"></span><span>Amber 20</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">FCDDA2</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #F9C46B"></span><span>Amber 30</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">F9C46B</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #F2A93B"></span><span>Amber 40</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">F2A93B</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #DB8B1A"></span><span>Amber 50</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">DB8B1A</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #B86E0E"></span><span>Amber 60</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">B86E0E</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #92560B"></span><span>Amber 70</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">92560B</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #6B3F0A"></span><span>Amber 80</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">6B3F0A</span></div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; padding: 4px 16px"><span style="display: block; width: 56px; height: 28px; border-radius: 4px; background: #452908"></span><span>Amber 90</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">452908</span></div>
+</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4F4C">Example scales. Use your partner's colors in place of teal and amber.</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Choose your colors with your partner</p><p style="margin: 0; font-size: 17px">Pick one <b>primary</b> color and one or two <b>secondary</b> colors, often from the partner's existing design assets, such as logo or websites. Add a <b>gray</b> for text and borders.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Draw a square and give it a Fill color</p><p style="margin: 0; font-size: 17px">Draw a small square, select it, and set its <b>Fill</b> to your first color.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Open Styles</p><p style="margin: 0; font-size: 17px">Next to <b>Fill</b>, click the <b>Styles</b> icon (four dots).</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Name the color</p><p style="margin: 0; font-size: 17px">Click <b>+</b> and give it a family name and a number, for example <b>Teal 50</b>.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">5</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Save it</p><p style="margin: 0; font-size: 17px">Click <b>Create style</b>. Repeat for every color.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">6</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Make a 10-step scale for each color</p><p style="margin: 0; font-size: 17px">Go from lightest to darkest: <b>Teal 5, 10, 20, 30, 40, 50, 60, 70, 80, 90</b>. Do the same for each secondary color and for gray. Aim to start with your original color at 50, decreasing or increasing value to create scale.&nbsp;</p></div></li>
+</ol>
+<p style="margin: 0; background: #E3F0F2; border-radius: 12px; padding: 16px 20px">Next, each style becomes a raw-color variable with the same family and number, so <b>Teal 70</b> becomes <b>teal-70</b>.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #0B5563">Then the tokens</p>
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Step by step: set up color tokens in Figma</h2>
+<p style="margin: 0">Follow these steps to build the two layers from the table above. You make <b>raw colors</b> first, then <b>job names</b> that point to them.</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
+<div style="flex: 1 1 300px; min-width: 0; border: 1px solid #D6DBD9; border-radius: 12px; overflow: hidden">
+<div style="background: #F4F6F5; padding: 10px 16px; font-size: 15px; font-weight: 700; border-bottom: 1px solid #D6DBD9">Collection: Primitives <span style="font-weight: 400; color: #4A4F4C">(hidden)</span></div>
+<div style="display: flex; flex-direction: column; font-size: 16px">
+<div style="display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; min-height: 46px; box-sizing: border-box; padding: 8px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 20px; height: 20px; border-radius: 4px; background: #1B1B1B"></span><span>gray-90</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">1B1B1B</span></div>
+<div style="display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; min-height: 46px; box-sizing: border-box; padding: 8px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 20px; height: 20px; border-radius: 4px; background: #0B5563"></span><span>teal-70</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">0B5563</span></div>
+<div style="display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; min-height: 46px; box-sizing: border-box; padding: 8px 16px; border-bottom: 1px solid #E8EBEA"><span style="display: block; width: 20px; height: 20px; border-radius: 4px; background: #B42318"></span><span>red-60</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">B42318</span></div>
+<div style="display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: center; column-gap: 12px; min-height: 46px; box-sizing: border-box; padding: 8px 16px"><span style="display: block; width: 20px; height: 20px; border-radius: 4px; background: #FFFFFF; border: 1px solid #8A918E; box-sizing: border-box"></span><span>white</span><span style="font-size: 14px; color: #4A4F4C; font-variant-numeric: tabular-nums">FFFFFF</span></div>
+</div>
+</div>
+<div style="flex: 0 0 auto; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; color: #0B5563; padding: 0 4px">alias →</div>
+<div style="flex: 1 1 340px; min-width: 0; border: 2px solid #0B5563; border-radius: 12px; overflow: hidden">
+<div style="background: #E3F0F2; padding: 10px 16px; font-size: 15px; font-weight: 700; border-bottom: 1px solid #C9E4EA">Collection: Semantic <span style="font-weight: 400; color: #333836">· mode: Default</span></div>
+<div style="display: flex; flex-direction: column; font-size: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 46px; box-sizing: border-box; padding: 8px 16px; border-bottom: 1px solid #E8EBEA; flex-wrap: wrap"><span>color/text/default</span><span style="font-size: 14px; background: rgb(244, 246, 245); border-radius: 999px; padding: 2px 10px">gray-90</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 46px; box-sizing: border-box; padding: 8px 16px; border-bottom: 1px solid #E8EBEA; flex-wrap: wrap"><span>color/action/primary</span><span style="font-size: 14px; background: #F4F6F5; border-radius: 999px; padding: 2px 10px">teal-70</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 46px; box-sizing: border-box; padding: 8px 16px; border-bottom: 1px solid #E8EBEA; flex-wrap: wrap"><span>color/feedback/error</span><span style="font-size: 14px; background: #F4F6F5; border-radius: 999px; padding: 2px 10px">red-60</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 46px; box-sizing: border-box; padding: 8px 16px; flex-wrap: wrap"><span>color/surface/default</span><span style="font-size: 14px; background: rgb(244, 246, 245); border-radius: 999px; padding: 2px 10px">white</span></div>
+</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4F4C">Simplified picture of the two collections you will build. In Figma, the gray pills show that a value points to another variable.</p>
+
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Open the Variables window</p><p style="margin: 0; font-size: 17px">Press <b>Esc</b> so nothing is selected. In the left sidebar, find <b>Variables</b> and click <b>+</b> to <b>Create collection.</b></p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Make a collection called "Primitives"</p><p style="margin: 0; font-size: 17px">Create a new collection named&nbsp;<b>Primitives</b>. This holds your raw colors.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Add raw colors with family and grade names</p><p style="margin: 0; font-size: 17px">Click <b>+ Create variable</b>, choose <b>Color</b>, and use the naming from this page: <b>gray-90</b>, <b>teal-70</b>, <b>red-60</b>, <b>white</b>. Paste each hex value.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Hide the raw colors</p><p style="margin: 0; font-size: 17px">Select all primitives, right-click or ctrl-click, and choose <b>Edit variable</b>. Turn on <b>Hide from publishing</b>, from Details setting, so teammates only see the job names.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">5</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Make a collection called "Semantic" with job names</p><p style="margin: 0; font-size: 17px">Create a second collection named <b>Semantic</b>. Add color variables named by job: <b>color/text/default</b>, <b>color/action/primary</b>, <b>color/feedback/error</b>, <b>color/surface/default</b>. The slashes sort them into groups automatically.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">6</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Point each job name to a raw color</p><p style="margin: 0; font-size: 17px">Right-click a value and choose <b>Create alias</b>. Pick the matching primitive, for example <b>color/text/default → gray-90</b>. Don't type hex codes here.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">7</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Define scope for color use</p><p style="margin: 0; font-size: 17px">Open <b>Edit variable</b> and define use in the <b>Scope</b> tab: i.e. limit text colors to text, so they don't show up for fills by mistake.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">8</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Add a High contrast mode</p><p style="margin: 0; font-size: 17px">In the Semantic collection, rename the first mode <b>Default</b>, then add a mode called <b>High contrast</b>. Point its values to darker or lighter primitives. Keep 50 grades apart to meet contrast ratio for text against background.</p></div></li>
+<li style="display: flex; gap: 16px; align-items: flex-start; background: #F4F6F5; border-radius: 12px; padding: 18px 20px"><span style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #0B5563; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">9</span><div style="min-width: 0"><p style="margin: 0 0 2px; font-weight: 700">Use only job names on your screens</p><p style="margin: 0; font-size: 17px">Select a layer, click the variable icon next to its fill, and choose a job name under Semantic. To preview High contrast, select a frame and switch its variable mode in the right sidebar under<b> Appearance</b>.</p></div></li>
+</ol>
+<p style="margin: 0; font-size: 15px; color: #4A4F4C">&nbsp;Menu names can change as Figma updates.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Never use color alone</h2>
+<p style="margin: 0">About 1 in 12 men has some form of color blindness. Always add a word or an icon.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px">
+<div style="border: 2px solid #1E6B3A; border-radius: 12px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-weight: 700; color: #1E6B3A">✓ Do</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 16px; font-weight: 700">Phone number</span>
+<span style="border: 2px solid #B42318; border-radius: 6px; height: 44px; display: block"></span>
+<span style="font-size: 16px; color: #B42318; font-weight: 700">⚠ Enter a phone number with 10 digits</span>
+</div>
+<p style="margin: 0; font-size: 16px">Red border, plus an icon and a message that says how to fix it.</p>
+</div>
+<div style="border: 2px solid #B42318; border-radius: 12px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-weight: 700; color: #B42318">✕ Don't</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 16px; font-weight: 700">Phone number</span>
+<span style="border: 2px solid #B42318; border-radius: 6px; height: 44px; display: block"></span>
+</div>
+<p style="margin: 0; font-size: 16px">Only the border turns red. Some people won't see it, and nobody knows what went wrong.</p>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Text: simple and free to load</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px">
+<div style="background: #F4F6F5; border-radius: 12px; padding: 20px 24px"><p style="margin: 0 0 4px; font-weight: 700">Use the phone's own font</p><p style="margin: 0; font-size: 17px">A "system font" is already on every device, so it costs 0 KB to download. Web fonts can add 50 to 300 KB.</p></div>
+<div style="background: #F4F6F5; border-radius: 12px; padding: 20px 24px"><p style="margin: 0 0 4px; font-weight: 700">16 px for body text</p><p style="margin: 0; font-size: 17px">Never smaller for reading text. Use a line height of 1.5.</p></div>
+<div style="background: #F4F6F5; border-radius: 12px; padding: 20px 24px"><p style="margin: 0 0 4px; font-weight: 700">4 or 5 sizes in total</p><p style="margin: 0; font-size: 17px">For example: 16, 20, 24, 32, and 40 px. Fewer sizes, clearer pages.</p></div>
+</div>
+</section>
+
+<nav aria-label="Pages" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; border-top: 1px solid #D6DBD9; padding-top: 24px">
+<a href="index.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 10px 24px; box-sizing: border-box; line-height: 1.3; border-radius: 8px; border: 2px solid #0B5563; color: #0B5563; font-weight: 700; text-decoration: none">← Start here</a>
+<a href="touch.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 10px 24px; box-sizing: border-box; line-height: 1.3; border-radius: 8px; background: #0B5563; color: #FFFFFF; font-weight: 700; text-decoration: none">Next: Easy to tap, easy to see →</a>
+</nav>
+
+</main>
+</div>
+<footer style="border-top: 1px solid #D6DBD9; background: #F4F6F5; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #333836; font-size: 15px; line-height: 1.6"><div style="max-width: 960px; margin: 0 auto; padding: 24px 20px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0"><b>Accessible Design Systems for Public Sites</b> by Christine Eum, California State University, Chico. Built with Claude.</p><p style="margin: 0">Except where otherwise noted, this work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>. Example images from the U.S. Web Design System are in the public domain. Focus-state images from the GOV.UK Design System are © Crown Copyright, used under the MIT License. See LICENSE.md for details.</p></div></footer>
+</body>
+</html>

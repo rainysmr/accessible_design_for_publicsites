@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part 3: Easy to tap, easy to see · Accessible Design Systems for Public Sites</title>
+<meta name="author" content="Christine Eum">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0B5563}a:hover{color:#063A43}
+a:focus-visible{outline:3px solid #0B5563;outline-offset:3px}
+.skip-link{position:absolute;left:-9999px;top:8px;background:#0B5563;color:#FFFFFF;padding:12px 16px;border-radius:8px;font-weight:700;z-index:10}
+.skip-link:focus{left:16px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div style="font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1B1B1B; background: #FFFFFF; font-size: 18px; line-height: 1.6">
+<div style="border-bottom: 1px solid #D6DBD9; background: #F4F6F5">
+<div style="max-width: 960px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; font-size: 15px">
+<a href="index.html" style="font-weight: 700; color: #1B1B1B; text-decoration: none">Accessible Design Systems for Public Sites</a>
+<span style="color: #4A4F4C">Part 3 of 6 · Easy to tap, easy to see</span>
+</div>
+</div>
+
+<main id="main" style="max-width: 960px; margin: 0 auto; padding: clamp(32px, 6vw, 56px) 20px 72px; display: flex; flex-direction: column; gap: clamp(40px, 6vw, 56px)">
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #0B5563">Part 3</p>
+<h1 style="margin: 0; font-size: clamp(32px, 6.5vw, 48px); line-height: 1.15">Easy to tap, easy to see</h1>
+<p style="margin: 0; font-size: clamp(19px, 3vw, 22px); line-height: 1.5; color: #333836">People tap with thumbs, on buses, with cracked screens or shaky hands. Some use a keyboard instead of a mouse or touch. Make every control easy to hit and easy to find.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Make tap targets big</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px">
+<div style="background: #0B5563; color: #FFFFFF; border-radius: 12px; padding: 24px">
+<p style="margin: 0; font-size: clamp(32px, 6vw, 44px); line-height: 1.1; font-weight: 700">44 × 44 px</p>
+<p style="margin: 8px 0 0; font-size: 17px">Our standard for anything people tap to finish a task.</p>
+</div>
+<div style="background: #F4F6F5; border-radius: 12px; padding: 24px">
+<p style="margin: 0; font-size: clamp(32px, 6vw, 44px); line-height: 1.1; font-weight: 700">24 × 24 px</p>
+<p style="margin: 8px 0 0; font-size: 17px">The smallest size WCAG 2.2 Level AA allows. Never go below it.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<figure style="margin: 0; flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="images/uswds-radio-tile.webp" alt="Two large radio button tiles. The first says 'A tap-friendly radio button.' The second is selected, with a blue border and light blue background." style="width: 100%; height: auto; border: 1px solid #D6DBD9; border-radius: 8px">
+<figcaption style="font-size: 15px; color: #4A4F4C">U.S. Web Design System: radio buttons as tiles.</figcaption>
+</figure>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0">A plain radio button is a tiny circle. Here the <b>whole tile</b> is the target, so the label and the empty space around it count too.</p>
+<p style="margin: 0">The selected tile changes in three ways: a filled circle, a thicker border, and a background color. It doesn't rely on color alone.</p>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Show where the keyboard is</h2>
+<p style="margin: 0">Some people move through a page with the Tab key: people who are blind, people who can't use a mouse, and people who prefer keyboard shortcuts. The <b>focus state</b> shows which control is active. Without it, they're lost.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<figure style="margin: 0; flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="images/govuk-text-input-focus.webp" alt="Two text inputs labelled 'What is your name?'. The top one is normal. The bottom one is focused, with a thick black border and a bright yellow outline." style="width: 100%; height: auto; border: 1px solid #D6DBD9; border-radius: 8px">
+<figcaption style="font-size: 15px; color: #4A4F4C">GOV.UK Design System: a text input before and after it gets focus.</figcaption>
+</figure>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0">When this field gets focus, its border gets thicker <b>and</b> a bright yellow ring appears. You can see it instantly, on any background.</p>
+<p style="margin: 0">You don't need yellow. You do need a ring that is clear and has at least 3 to 1 contrast.</p>
+</div>
+</div>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="images/govuk-radios-focus.webp" alt="The question 'Have you changed your name?' with Yes and No radio buttons. The No option is selected and has a yellow focus ring around it." style="width: 100%; height: auto; border: 1px solid #D6DBD9; border-radius: 8px">
+<figcaption style="font-size: 15px; color: #4A4F4C">GOV.UK Design System: the same focus style on a radio button. One style, used everywhere.</figcaption>
+</figure>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Do and don't</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px">
+<div style="border: 2px solid #1E6B3A; border-radius: 12px; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-weight: 700; color: #1E6B3A">✓ Do</p>
+<div style="display: flex; padding: 4px">
+<span style="display: inline-flex; align-items: center; min-height: 48px; padding: 10px 24px; box-sizing: border-box; line-height: 1.3; border-radius: 8px; background: #0B5563; color: #FFFFFF; font-weight: 700; outline: 3px solid #1B1B1B; outline-offset: 3px">Send my application</span>
+</div>
+<p style="margin: 0; font-size: 16px">A 48 px tall button with a dark 3 px ring, set 3 px outside the button.</p>
+</div>
+<div style="border: 2px solid #B42318; border-radius: 12px; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-weight: 700; color: #B42318">✕ Don't</p>
+<div style="display: flex; padding: 4px; align-items: center; gap: 12px">
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 10px; border-radius: 4px; background: #0B5563; color: #FFFFFF; font-size: 13px; box-shadow: 0 0 0 2px #C9E4EA">Submit</span>
+</div>
+<p style="margin: 0; font-size: 16px">A tiny button with a faint glow for focus. Hard to tap and almost invisible to keyboard users.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #F4F6F5; border-radius: 16px; padding: clamp(20px, 4vw, 28px) clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 26px; line-height: 1.3">Try this in Figma</h2>
+<ul style="margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 6px">
+<li>Give every component a <b>Focus</b> variant next to Default, Hover, and Pressed.</li>
+<li>Build the ring as a 2 to 3 px stroke on an outer frame with 2 to 3 px of padding.</li>
+<li>Check that sticky headers and cookie banners never cover a focused field (WCAG 2.4.11).</li>
+<li>Set a <b>minimum height of 44 px</b> on buttons and form fields in Auto Layout.</li>
+</ul>
+</section>
+
+<nav aria-label="Pages" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; border-top: 1px solid #D6DBD9; padding-top: 24px">
+<a href="colors.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 10px 24px; box-sizing: border-box; line-height: 1.3; border-radius: 8px; border: 2px solid #0B5563; color: #0B5563; font-weight: 700; text-decoration: none">← Colors and text</a>
+<a href="layout.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 10px 24px; box-sizing: border-box; line-height: 1.3; border-radius: 8px; background: #0B5563; color: #FFFFFF; font-weight: 700; text-decoration: none">Next: Small screen first →</a>
+</nav>
+
+</main>
+</div>
+<footer style="border-top: 1px solid #D6DBD9; background: #F4F6F5; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #333836; font-size: 15px; line-height: 1.6"><div style="max-width: 960px; margin: 0 auto; padding: 24px 20px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0"><b>Accessible Design Systems for Public Sites</b> by Christine Eum, California State University, Chico. Built with Claude.</p><p style="margin: 0">Except where otherwise noted, this work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>. Example images from the U.S. Web Design System are in the public domain. Focus-state images from the GOV.UK Design System are © Crown Copyright, used under the MIT License. See LICENSE.md for details.</p></div></footer>
+</body>
+</html>

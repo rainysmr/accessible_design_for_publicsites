@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part 6: When the internet is slow · Accessible Design Systems for Public Sites</title>
+<meta name="author" content="Christine Eum">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0B5563}a:hover{color:#063A43}
+a:focus-visible{outline:3px solid #0B5563;outline-offset:3px}
+.skip-link{position:absolute;left:-9999px;top:8px;background:#0B5563;color:#FFFFFF;padding:12px 16px;border-radius:8px;font-weight:700;z-index:10}
+.skip-link:focus{left:16px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div style="font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1B1B1B; background: #FFFFFF; font-size: 18px; line-height: 1.6">
+<div style="border-bottom: 1px solid #D6DBD9; background: #F4F6F5">
+<div style="max-width: 960px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; font-size: 15px">
+<a href="index.html" style="font-weight: 700; color: #1B1B1B; text-decoration: none">Accessible Design Systems for Public Sites</a>
+<span style="color: #4A4F4C">Part 6 of 6 · Slow internet and your checklist</span>
+</div>
+</div>
+
+<main id="main" style="max-width: 960px; margin: 0 auto; padding: clamp(32px, 6vw, 56px) 20px 72px; display: flex; flex-direction: column; gap: clamp(40px, 6vw, 56px)">
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #0B5563">Part 6</p>
+<h1 style="margin: 0; font-size: clamp(32px, 6.5vw, 48px); line-height: 1.15">When the internet is slow</h1>
+<p style="margin: 0; font-size: clamp(19px, 3vw, 22px); line-height: 1.5; color: #333836">A weak signal or a prepaid data plan can decide whether someone finishes a task. Design light pages, and plan for when things go wrong.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Keep pages light</h2>
+<p style="margin: 0">Our course budget: the <b>first screen of each key page loads in 500 KB or less</b>. Compare that with a typical web page today.</p>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 16px"><b>Typical mobile home page</b> · about 2,300 KB</p>
+<div style="height: 32px; width: 100%; background: #8A918E; border-radius: 4px"></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 16px"><b>Our budget</b> · 500 KB</p>
+<div style="height: 32px; width: 22%; background: #0B5563; border-radius: 4px"></div>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4F4C">Source: HTTP Archive Web Almanac 2025, median mobile home page, July 2025.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px">
+<div style="background: #F4F6F5; border-radius: 12px; padding: 20px 24px"><p style="margin: 0 0 4px; font-weight: 700">Images: 200 KB in total</p><p style="margin: 0; font-size: 17px">At most one meaningful photo at the top. Export as WebP.</p></div>
+<div style="background: #F4F6F5; border-radius: 12px; padding: 20px 24px"><p style="margin: 0 0 4px; font-weight: 700">Fonts: 0 KB</p><p style="margin: 0; font-size: 17px">Use the system font. One brand font at most, headings only.</p></div>
+<div style="background: #F4F6F5; border-radius: 12px; padding: 20px 24px"><p style="margin: 0 0 4px; font-weight: 700">Icons: one simple set</p><p style="margin: 0; font-size: 17px">About 20 small SVG icons, all in the same style.</p></div>
+<div style="background: #F4F6F5; border-radius: 12px; padding: 20px 24px"><p style="margin: 0 0 4px; font-weight: 700">Video: only on tap</p><p style="margin: 0; font-size: 17px">No autoplay, no carousels. Show the size: "Watch video, 12 MB."</p></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: clamp(20px, 3.5vw, 24px); line-height: 1.3">Example: the same image, three file types</h3>
+<p style="margin: 0">WebP is about a sixth the size of the PNG, with no visible difference.</p>
+<div style="overflow-x: auto; border: 1px solid #D6DBD9; border-radius: 12px">
+<table style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 16px">
+<thead><tr style="background: #F4F6F5; text-align: left"><th style="padding: 10px 16px">Example Image</th><th style="padding: 10px 16px">PNG</th><th style="padding: 10px 16px">JPEG</th><th style="padding: 10px 16px; color: #0B5563">WebP</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #D6DBD9"><td style="padding: 10px 16px">"Page not found" screenshot (U.S. Web Design System), 870 × 650 px</td><td style="padding: 10px 16px">198 KB</td><td style="padding: 10px 16px">65 KB</td><td style="padding: 10px 16px; font-weight: 700; color: #0B5563">33 KB</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 15px; color: #4A4F4C">Measured for this reading: JPEG at quality 80, WebP at quality 75. The WebP version uses only 33 of the 200 KB image budget. A photo straight from a phone camera is often several MB, so always resize and compress it before uploading.</p>
+<div style="background: #F4F6F5; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 6px; font-size: 17px">
+<p style="margin: 0; font-weight: 700">How to make a WebP</p>
+<ol style="margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 4px">
+<li>Bring in original image or export your image from Figma as PNG or JPG.</li>
+<li>Open <a href="https://squoosh.app">Squoosh</a> (squoosh.app), Google's free image exporting tool, and drop the file in.</li>
+<li>Set the format to <b>WebP</b>.</li>
+<li>Resize to the largest width the image will show on the page, then download to export.</li>
+</ol>
+</div>
+</div>
+<p style="margin: 0; background: #E3F0F2; border-radius: 12px; padding: 16px 20px"><b>Text first:</b> hours, addresses, phone numbers, and deadlines must be real text, never part of an image. Text loads fast and can be read aloud, translated, and zoomed.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Help people keep a record</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<figure style="margin: 0; flex: 0 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="images/uswds-keep-a-record.webp" alt="A form confirmation page with Save and Print buttons, the submission date, how long a response takes, a phone number for questions, and a summary of the answers including a reference number." style="width: 100%; height: auto; border: 1px solid #D6DBD9; border-radius: 8px">
+<figcaption style="font-size: 15px; color: #4A4F4C">U.S. Web Design System: "Keep a record" pattern, with sample data.</figcaption>
+</figure>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0">After someone sends a form, the signal may drop. This confirmation page gives them everything they need, right away:</p>
+<ul style="margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 6px">
+<li><b>Save</b> and <b>Print</b> buttons</li>
+<li>a reference number</li>
+<li>when to expect an answer</li>
+<li>a phone number for questions</li>
+</ul>
+<p style="margin: 0">Many people take a screenshot instead, so make the page make sense as a picture too.</p>
+</div>
+</div>
+</section>
+
+<section style="border: 2px solid #0B5563; border-radius: 16px; padding: clamp(20px, 4vw, 28px) clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(24px, 4.5vw, 32px); line-height: 1.25">Your checklist</h2>
+<p style="margin: 0">Check every component before prototyping.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 10px 32px; font-size: 17px">
+<li>☐ Uses only Figma variables, no loose values</li>
+<li>☐ Text contrast 4.5 to 1 (large text 3 to 1)</li>
+<li>☐ Never uses color alone</li>
+<li>☐ Tap targets 44 × 44 px</li>
+<li>☐ Clear focus state, never covered</li>
+<li>☐ Works at 320 px and at 1280 px</li>
+<li>☐ Plain-language labels and errors</li>
+<li>☐ Within the 500 KB budget</li>
+</ul>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.3">Sources and image credits</h2>
+<ul style="margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 6px; color: #333836">
+<li>Examples from the <a href="https://designsystem.digital.gov/">U.S. Web Design System</a>, a U.S. government work in the public domain. Images cropped and resized.</li>
+<li>Focus examples from the <a href="https://design-system.service.gov.uk/get-started/focus-states/">GOV.UK Design System</a>, © Crown Copyright (Government Digital Service), MIT License.</li>
+<li>Figma color-picker screenshot (Part 2): the Figma interface, shown for teaching purposes. Figma is a trademark of Figma, Inc.</li>
+<li><a href="https://www.w3.org/WAI/WCAG22/quickref/">WCAG 2.2 Quick Reference</a>, W3C.</li>
+<li><a href="https://www.pewresearch.org/chart/young-adults-hispanic-adults-those-with-lower-incomes-are-more-likely-to-rely-on-smartphones-for-internet/">Pew Research Center: smartphone dependence, 2025</a>.</li>
+<li><a href="https://almanac.httparchive.org/en/2025/page-weight">HTTP Archive Web Almanac 2025: Page Weight</a>.</li>
+</ul>
+</section>
+
+<nav aria-label="Pages" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; border-top: 1px solid #D6DBD9; padding-top: 24px">
+<a href="words.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 10px 24px; box-sizing: border-box; line-height: 1.3; border-radius: 8px; border: 2px solid #0B5563; color: #0B5563; font-weight: 700; text-decoration: none">← Words everyone understands</a>
+<a href="index.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 10px 24px; box-sizing: border-box; line-height: 1.3; border-radius: 8px; background: #0B5563; color: #FFFFFF; font-weight: 700; text-decoration: none">Back to the start</a>
+</nav>
+
+</main>
+</div>
+<footer style="border-top: 1px solid #D6DBD9; background: #F4F6F5; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #333836; font-size: 15px; line-height: 1.6"><div style="max-width: 960px; margin: 0 auto; padding: 24px 20px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0"><b>Accessible Design Systems for Public Sites</b> by Christine Eum, California State University, Chico. Built with Claude.</p><p style="margin: 0">Except where otherwise noted, this work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>. Example images from the U.S. Web Design System are in the public domain. Focus-state images from the GOV.UK Design System are © Crown Copyright, used under the MIT License. See LICENSE.md for details.</p></div></footer>
+</body>
+</html>
